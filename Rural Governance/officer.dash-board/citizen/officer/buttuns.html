@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Home</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 220px;
+            margin: 15px auto;
+            padding: 12px;
+            font-size: 16px;
+            text-decoration: none;
+            color: white;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .officer {
+            background-color: #007bff;
+        }
+
+        .officer:hover {
+            background-color: #0056b3;
+        }
+
+        .citizen {
+            background-color: #28a745;
+        }
+
+        .citizen:hover {
+            background-color: #1e7e34;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome to Portal</h1>
+
+    <!-- Officer Button -->
+    <a href="/Rural Governance_1/Rural Governance/Best one(1)/admin_dashboard/officer_registration.html" class="btn officer">
+        <i class="fas fa-user-shield"></i>
+        Officer Registration
+    </a>
+
+    <!-- Citizen Button -->
+    <a href="/Rural Governance_1/Rural Governance/citizenregistration.html" class="btn citizen">
+        <i class="fas fa-user"></i>
+        Citizen Registration
+    </a>
+</div>
+
+</body>
+</html>
